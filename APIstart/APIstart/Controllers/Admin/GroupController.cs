@@ -95,7 +95,6 @@ namespace APIstart.Controllers.Admin
                 RoomId = group.RoomId
             };
             return Ok(groupDto);
-
         }
 
     }

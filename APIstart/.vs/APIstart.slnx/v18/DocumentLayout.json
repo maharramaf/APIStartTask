@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "APIstart\\Controllers\\Admin\\GroupController.cs",
               "ToolTip": "C:\\Users\\MEHERREM\\OneDrive\\Desktop\\ApiTask\\APIstart\\APIstart\\Controllers\\Admin\\GroupController.cs",
               "RelativeToolTip": "APIstart\\Controllers\\Admin\\GroupController.cs",
-              "ViewState": "AgIAAEcAAAAAAAAAAAA9wGEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowGAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-28T06:05:34.758Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "APIstart\\Data\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-28T06:05:23.2Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-28T06:05:23.2Z"
             }
           ]
         }
